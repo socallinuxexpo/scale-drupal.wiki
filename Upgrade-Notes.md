@@ -16,6 +16,6 @@ Then to update prod site:
 * From the WebUI, disable and uninstall troublesome modules (as of writing, just `backup_migrate`)
 * Optionally put site in maintenance mode (http://www.socallinuxexpo.org/admin/config/development/maintenance)
 * Merge PR, update checkout on site
-* Enable troublesomemodules (to setup tables): `drush en backup_migrae`
+* Enable troublesome modules (to setup tables): `drush en backup_migrae`
 * Do DB updates, `drush updb -y`
 * Take site out of maintenance mode, if applicable
