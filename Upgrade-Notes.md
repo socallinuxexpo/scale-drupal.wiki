@@ -2,7 +2,7 @@
 
 In dev env:
 
-* [Update the core](https://www.drupal.org/docs/7/update/core-option-1) - basically:
+* [Update the core](https://www.drupal.org/docs/7/update/core-option-1) staying within the major version. That's basically:
   * Overwrite everything except `sites` directory and then `drush updb -y`
 * Update each module:
   * for each module in `drush ups | grep 'Update available'`, do:
