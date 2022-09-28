@@ -19,3 +19,4 @@ Then to update prod site:
 * Enable troublesome modules (to setup tables): `drush en backup_migrate`
 * Do DB updates, `drush updb -y`
 * Take site out of maintenance mode, if applicable
+* Flush the cache with `drush cc all`
